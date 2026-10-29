@@ -13,5 +13,5 @@
 
 int	ft_isprint(int c)
 {
-	return (!(c != 127 && c >= 32));
+	return (c != 127 && c >= 32);
 }
