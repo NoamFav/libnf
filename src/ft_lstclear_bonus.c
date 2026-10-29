@@ -1,16 +1,26 @@
-void	ft_lstclear(t_list *begin_list, void (*free_fct)(void *))
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_lstclear_bonus.c                                :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: noamfavier <noam.favier@learner.42.tech>   +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/10/29 17:48:39 by noamfavier        #+#    #+#             */
+/*   Updated: 2026/10/29 18:04:59 by noamfavier       ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
+#include "libft.h"
+
+void	ft_lstclear(t_list **lst, void (*del)(void *))
 {
-	t_list	*current;
 	t_list	*tmp;
 
-	current = begin_list;
-	if (!current)
-		return ;
-	while (current)
+	while (*lst)
 	{
-		tmp = current->next;
-		(*free_fct)(current->data);
-		free(current);
-		current = tmp;
+		tmp = (*lst)->next;
+		ft_lstdelone(*lst, del);
+		*lst = tmp;
 	}
+	*lst = NULL;
 }
