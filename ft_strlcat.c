@@ -6,7 +6,7 @@
 /*   By: noamfavier <noam.favier@learner.42.tech>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/26 16:12:45 by noamfavier        #+#    #+#             */
-/*   Updated: 2026/10/26 16:36:34 by noamfavier       ###   ########.fr       */
+/*   Updated: 2026/11/03 21:34:09 by noamfavier       ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 #include "libft.h"
@@ -18,7 +18,7 @@ size_t	ft_strlcat(char *dst, const char *src, size_t size)
 
 	dlen = 0;
 	i = 0;
-	while (dst[dlen] && dlen < size)
+	while (dlen < size && dst[dlen])
 		dlen++;
 	if (size <= dlen)
 		return (size + ft_strlen(src));
