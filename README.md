@@ -1,34 +1,44 @@
-_This activity has been created as part of the 42 curriculum by nfavier_
+*This project has been created as part of the 42 curriculum by nfavier.*
 
-# Libft
+# Libft 󰌱
 
-## Description
+## Description 󰈙
 
-Libft is the first project in the 42 curriculum.
-It is a library of ```ft_``` functions representing common task required for the _C_ Language.
-It presents 42 functions, each compiled in the *Makefile*.
-It provides a solid understanding of key notions in the C language, like memory allocation (_malloc_), as well as type casting, strings handling, and garbage collection.
+libft is a static C library, `libft.a`, rebuilt from scratch as the first project of the 42 common core. The goal is to understand how the standard libc functions actually work by reimplementing them, with the `ft_` prefix. It also adds a set of string, output and linked-list helper functions that every later C project in the cursus may link against.
 
-## Instructions
+The library covers:
 
-The library is compiled by using the Makefile with the following command pattern:
+- **Libc reimplementations**: `ft_isalpha` `ft_isdigit` `ft_isalnum` `ft_isascii` `ft_isprint` `ft_strlen` `ft_memset` `ft_bzero` `ft_memcpy` `ft_memmove` `ft_strlcpy` `ft_strlcat` `ft_toupper` `ft_tolower` `ft_strchr` `ft_strrchr` `ft_strncmp` `ft_memchr` `ft_memcmp` `ft_strnstr` `ft_atoi` `ft_calloc` `ft_strdup`
+- **Additional functions**: `ft_substr` `ft_strjoin` `ft_strtrim` `ft_split` `ft_itoa` `ft_strmapi` `ft_striteri` `ft_putchar_fd` `ft_putstr_fd` `ft_putendl_fd` `ft_putnbr_fd`
+- **Linked lists** (`t_list`): `ft_lstnew` `ft_lstadd_front` `ft_lstsize` `ft_lstlast` `ft_lstadd_back` `ft_lstdelone` `ft_lstclear` `ft_lstiter` `ft_lstmap`
 
-```sh
-make <key>...
-```
+All prototypes live in `libft.h`. The code follows the 42 Norminette and compiles with `-Wall -Wextra -Werror`.
 
-the available keys are: _all_, _clean_, _fclean_, _re_
+## Instructions 
 
-Note that soleley using ```make``` will simply compile the library on its own, acting like ```make all```
-
-A typical usage would be:
+Build:
 
 ```sh
-make all clean # Compile the entire library then clean the garbage *.o added
+make        # builds libft.a
+make clean  # removes object files
+make fclean # removes object files and libft.a
+make re     # rebuilds everything
 ```
 
-## Ressources
+Use it in a project:
 
-The main resource used in this activity was the [libc library documentation](https://www.gnu.org/software/libc/) as well as the man page from [Linux Man Page](href:https://man7.org/linux/man-pages/)
+```c
+#include "libft.h"
+```
 
-_LLM models werent used for this activity_
+```sh
+cc -Wall -Wextra -Werror main.c -L. -lft -I.
+```
+
+## Resources 󰙨
+
+- `man 3` pages for every reimplemented libc function
+- The 42 Norminette
+- [Tripouille/libftTester](https://github.com/Tripouille/libftTester), used to test every function (may cause prayers)
+
+**AI usage 󱜙 **: LLM models were not used to write any of the following: function logic, Makefile, header file; which were implemented by hand (or keystroke if you're feeling specific). Claude Opus 5.5 was used for the first draft this README (the rest is me :P).
