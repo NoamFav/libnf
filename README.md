@@ -41,4 +41,4 @@ cc -Wall -Wextra -Werror main.c -L. -lft -I.
 - The 42 Norminette
 - [Tripouille/libftTester](https://github.com/Tripouille/libftTester), used to test every function (may cause prayers)
 
-**AI usage 󱜙**: LLMs were not used to write any of the following: function logic, Makefile, header file; which were implemented by hand (or keystroke if you're feeling specific). Claude Opus 5.5 was used for the first draft of this README (the rest is me :P).
+**AI usage 󱜙**: LLMs were not used to write any of the following: function logic, Makefile, header file; which were implemented by hand (or keystroke if we're pedantic). Claude Opus 5.5 was used for the first draft of this README (the rest is all me).
