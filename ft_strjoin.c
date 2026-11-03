@@ -25,6 +25,5 @@ char	*ft_strjoin(char const *s1, char const *s2)
 		return (NULL);
 	ft_strlcpy(result, s1, len1 +1);
 	ft_strlcat(result, s2, len1 + len2 + 1);
-	result[len1 + len2] = '\0';
 	return (result);
 }

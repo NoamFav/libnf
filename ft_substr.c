@@ -13,13 +13,14 @@
 
 char	*ft_substr(char const *s, unsigned int start, size_t len)
 {
-	char			*out;
-	size_t			size;
-	size_t			left;
+	char	*out;
+	size_t	size;
+	size_t	left;
 
-	if (start >= ft_strlen(s))
+	size = ft_strlen(s);
+	if (start >= size)
 		return (ft_calloc(1, 1));
-	left = ft_strlen(s) - start;
+	left = size - start;
 	if (len < left)
 		size = len;
 	else

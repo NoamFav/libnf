@@ -14,15 +14,5 @@
 
 void	ft_putstr_fd(char *str, int fd)
 {
-	int		len;
-	char	*cp;
-
-	len = 0;
-	cp = str;
-	while (*cp)
-	{
-		len++;
-		cp++;
-	}
-	write(fd, str, len);
+	write(fd, str, ft_strlen(str));
 }

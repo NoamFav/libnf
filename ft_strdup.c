@@ -13,19 +13,15 @@
 
 char	*ft_strdup(const char *src)
 {
-	size_t	i;
 	size_t	len;
 	char	*cp;
 
 	if (!src)
 		return (NULL);
-	i = -1;
 	len = ft_strlen(src);
 	cp = malloc((len + 1) * sizeof(char));
 	if (!cp)
 		return (NULL);
-	while (++i < len)
-		cp[i] = src[i];
-	cp[i] = '\0';
+	ft_memcpy(cp, src, len + 1);
 	return (cp);
 }
