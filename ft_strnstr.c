@@ -3,12 +3,13 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strnstr.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: noamfavier <noam.favier@learner.42.tech>   +#+  +:+       +#+        */
+/*   By: nfavier <noam.favier@learner.42.tech>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/10/26 14:01:16 by noamfavier        #+#    #+#             */
-/*   Updated: 2026/10/26 14:42:32 by noamfavier       ###   ########.fr       */
+/*   Created: 2026/11/14 14:15:34 by nfavier           #+#    #+#             */
+/*   Updated: 2026/11/14 14:15:34 by nfavier          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
 #include "libft.h"
 
 char	*ft_strnstr(const char *big, const char *little, size_t len)

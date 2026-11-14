@@ -3,12 +3,13 @@
 /*                                                        :::      ::::::::   */
 /*   ft_memchr.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: noamfavier <noam.favier@learner.42.tech>   +#+  +:+       +#+        */
+/*   By: nfavier <noam.favier@learner.42.tech>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/10/26 17:06:37 by noamfavier        #+#    #+#             */
-/*   Updated: 2026/10/26 17:24:07 by noamfavier       ###   ########.fr       */
+/*   Created: 2026/11/14 14:14:52 by nfavier           #+#    #+#             */
+/*   Updated: 2026/11/14 14:14:52 by nfavier          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
 #include "libft.h"
 
 void	*ft_memchr(const void *s, int c, size_t n)

@@ -3,12 +3,13 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strrchr.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: noamfavier <noam.favier@learner.42.tech>   +#+  +:+       +#+        */
+/*   By: nfavier <noam.favier@learner.42.tech>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/10/26 16:57:59 by noamfavier        #+#    #+#             */
-/*   Updated: 2026/10/26 17:04:50 by noamfavier       ###   ########.fr       */
+/*   Created: 2026/11/14 14:15:33 by nfavier           #+#    #+#             */
+/*   Updated: 2026/11/14 14:15:33 by nfavier          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
 #include "libft.h"
 
 char	*ft_strrchr(const char *s, int c)

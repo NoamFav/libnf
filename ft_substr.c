@@ -3,12 +3,13 @@
 /*                                                        :::      ::::::::   */
 /*   ft_substr.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: noamfavier <noam.favier@learner.42.tech>   +#+  +:+       +#+        */
+/*   By: nfavier <noam.favier@learner.42.tech>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/10/29 15:59:54 by noamfavier        #+#    #+#             */
-/*   Updated: 2026/10/29 16:27:24 by noamfavier       ###   ########.fr       */
+/*   Created: 2026/11/14 14:15:03 by nfavier           #+#    #+#             */
+/*   Updated: 2026/11/14 14:15:06 by nfavier          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
 #include "libft.h"
 
 char	*ft_substr(char const *s, unsigned int start, size_t len)

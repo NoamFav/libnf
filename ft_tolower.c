@@ -3,12 +3,13 @@
 /*                                                        :::      ::::::::   */
 /*   ft_tolower.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: noamfavier <noam.favier@learner.42.tech>   +#+  +:+       +#+        */
+/*   By: nfavier <noam.favier@learner.42.tech>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/10/26 14:02:34 by noamfavier        #+#    #+#             */
-/*   Updated: 2026/10/26 14:44:24 by noamfavier       ###   ########.fr       */
+/*   Created: 2026/11/14 14:15:31 by nfavier           #+#    #+#             */
+/*   Updated: 2026/11/14 14:15:31 by nfavier          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
 #include "libft.h"
 
 int	ft_tolower(int c)

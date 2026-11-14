@@ -3,12 +3,13 @@
 /*                                                        :::      ::::::::   */
 /*   ft_lstiter.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: noamfavier <noam.favier@learner.42.tech>   +#+  +:+       +#+        */
+/*   By: nfavier <noam.favier@learner.42.tech>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/10/29 17:52:41 by noamfavier        #+#    #+#             */
-/*   Updated: 2026/11/03 21:23:57 by noamfavier       ###   ########.fr       */
+/*   Created: 2026/11/14 14:15:47 by nfavier           #+#    #+#             */
+/*   Updated: 2026/11/14 14:15:47 by nfavier          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
 #include "libft.h"
 
 void	ft_lstiter(t_list *begin_list, void (*f)(void *))

@@ -3,12 +3,13 @@
 /*                                                        :::      ::::::::   */
 /*   ft_isascii.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: noamfavier <noam.favier@learner.42.tech>   +#+  +:+       +#+        */
+/*   By: nfavier <noam.favier@learner.42.tech>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/10/26 14:50:54 by noamfavier        #+#    #+#             */
-/*   Updated: 2026/10/26 14:52:03 by noamfavier       ###   ########.fr       */
+/*   Created: 2026/11/14 14:13:31 by nfavier           #+#    #+#             */
+/*   Updated: 2026/11/14 14:13:31 by nfavier          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
 #include "libft.h"
 
 int	ft_isascii(int c)

@@ -3,12 +3,13 @@
 /*                                                        :::      ::::::::   */
 /*   ft_memset.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: noamfavier <noam.favier@learner.42.tech>   +#+  +:+       +#+        */
+/*   By: nfavier <noam.favier@learner.42.tech>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/10/26 14:52:24 by noamfavier        #+#    #+#             */
-/*   Updated: 2026/10/26 15:15:09 by noamfavier       ###   ########.fr       */
+/*   Created: 2026/11/14 14:15:30 by nfavier           #+#    #+#             */
+/*   Updated: 2026/11/14 14:15:30 by nfavier          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
 #include "libft.h"
 
 void	*ft_memset(void *s, int c, size_t n)

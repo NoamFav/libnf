@@ -3,12 +3,13 @@
 /*                                                        :::      ::::::::   */
 /*   ft_lstnew.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: noamfavier <noam.favier@learner.42.tech>   +#+  +:+       +#+        */
+/*   By: nfavier <noam.favier@learner.42.tech>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/10/29 17:52:00 by noamfavier        #+#    #+#             */
-/*   Updated: 2026/11/03 21:24:01 by noamfavier       ###   ########.fr       */
+/*   Created: 2026/11/14 14:15:54 by nfavier           #+#    #+#             */
+/*   Updated: 2026/11/14 14:15:54 by nfavier          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
 #include "libft.h"
 
 t_list	*ft_lstnew(void *content)

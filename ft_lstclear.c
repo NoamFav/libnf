@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_lstclear.c                                      :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: noamfavier <noam.favier@learner.42.tech>   +#+  +:+       +#+        */
+/*   By: nfavier <noam.favier@learner.42.tech>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/10/29 17:48:39 by noamfavier        #+#    #+#             */
-/*   Updated: 2026/11/03 21:23:53 by noamfavier       ###   ########.fr       */
+/*   Created: 2026/11/14 14:15:49 by nfavier           #+#    #+#             */
+/*   Updated: 2026/11/14 14:15:49 by nfavier          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 

@@ -3,12 +3,13 @@
 /*                                                        :::      ::::::::   */
 /*   ft_isalpha.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: noamfavier <noam.favier@learner.42.tech>   +#+  +:+       +#+        */
+/*   By: nfavier <noam.favier@learner.42.tech>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/10/26 13:41:56 by noamfavier        #+#    #+#             */
-/*   Updated: 2026/10/26 14:20:28 by noamfavier       ###   ########.fr       */
+/*   Created: 2026/11/14 14:13:43 by nfavier           #+#    #+#             */
+/*   Updated: 2026/11/14 14:13:52 by nfavier          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
 #include "libft.h"
 
 int	ft_isalpha(int c)

@@ -3,12 +3,13 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strdup.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: noamfavier <noam.favier@learner.42.tech>   +#+  +:+       +#+        */
+/*   By: nfavier <noam.favier@learner.42.tech>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/10/26 13:58:29 by noamfavier        #+#    #+#             */
-/*   Updated: 2026/10/26 14:34:59 by noamfavier       ###   ########.fr       */
+/*   Created: 2026/11/14 14:14:28 by nfavier           #+#    #+#             */
+/*   Updated: 2026/11/14 14:14:29 by nfavier          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
 #include "libft.h"
 
 char	*ft_strdup(const char *src)

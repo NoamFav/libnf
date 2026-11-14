@@ -3,12 +3,13 @@
 /*                                                        :::      ::::::::   */
 /*   ft_isdigit.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: noamfavier <noam.favier@learner.42.tech>   +#+  +:+       +#+        */
+/*   By: nfavier <noam.favier@learner.42.tech>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/10/26 13:52:44 by noamfavier        #+#    #+#             */
-/*   Updated: 2026/10/26 14:21:16 by noamfavier       ###   ########.fr       */
+/*   Created: 2026/11/14 14:13:08 by nfavier           #+#    #+#             */
+/*   Updated: 2026/11/14 14:13:08 by nfavier          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
 #include "libft.h"
 
 int	ft_isdigit(int c)

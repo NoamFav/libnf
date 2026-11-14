@@ -3,12 +3,13 @@
 /*                                                        :::      ::::::::   */
 /*   ft_itoa.c                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: noamfavier <noam.favier@learner.42.tech>   +#+  +:+       +#+        */
+/*   By: nfavier <noam.favier@learner.42.tech>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/10/29 16:29:17 by noamfavier        #+#    #+#             */
-/*   Updated: 2026/10/29 16:55:32 by noamfavier       ###   ########.fr       */
+/*   Created: 2026/11/14 14:13:02 by nfavier           #+#    #+#             */
+/*   Updated: 2026/11/14 14:13:03 by nfavier          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
 #include "libft.h"
 
 static size_t	count_digits(unsigned int u)

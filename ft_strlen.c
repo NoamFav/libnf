@@ -3,13 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strlen.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: noamfavier <noam.favier@learner.42.tech>   +#+  +:+       +#+        */
+/*   By: nfavier <noam.favier@learner.42.tech>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/10/26 13:57:23 by noamfavier        #+#    #+#             */
-/*   Updated: 2026/10/26 14:36:07 by noamfavier       ###   ########.fr       */
+/*   Created: 2026/11/14 14:15:25 by nfavier           #+#    #+#             */
+/*   Updated: 2026/11/14 14:15:25 by nfavier          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
+/
 #include "libft.h"
 
 size_t	ft_strlen(const char *str)

@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strjoin.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: noamfavier <noam.favier@learner.42.tech>   +#+  +:+       +#+        */
+/*   By: nfavier <noam.favier@learner.42.tech>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/10/26 14:04:00 by noamfavier        #+#    #+#             */
-/*   Updated: 2026/10/26 14:17:17 by noamfavier       ###   ########.fr       */
+/*   Created: 2026/11/14 14:15:51 by nfavier           #+#    #+#             */
+/*   Updated: 2026/11/14 14:15:51 by nfavier          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 

@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_memcpy.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: noamfavier <noam.favier@learner.42.tech>   +#+  +:+       +#+        */
+/*   By: nfavier <noam.favier@learner.42.tech>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/10/26 14:03:06 by noamfavier        #+#    #+#             */
-/*   Updated: 2026/10/26 14:22:24 by noamfavier       ###   ########.fr       */
+/*   Created: 2026/11/14 14:14:46 by nfavier           #+#    #+#             */
+/*   Updated: 2026/11/14 14:14:46 by nfavier          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 

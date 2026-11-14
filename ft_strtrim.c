@@ -3,12 +3,13 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strtrim.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: noamfavier <noam.favier@learner.42.tech>   +#+  +:+       +#+        */
+/*   By: nfavier <noam.favier@learner.42.tech>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/10/29 16:58:46 by noamfavier        #+#    #+#             */
-/*   Updated: 2026/10/29 17:31:45 by noamfavier       ###   ########.fr       */
+/*   Created: 2026/11/14 14:15:32 by nfavier           #+#    #+#             */
+/*   Updated: 2026/11/14 14:15:32 by nfavier          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
 #include "libft.h"
 
 static int	ft_isin(char c, char const *set)

@@ -3,12 +3,13 @@
 /*                                                        :::      ::::::::   */
 /*   ft_toupper.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: noamfavier <noam.favier@learner.42.tech>   +#+  +:+       +#+        */
+/*   By: nfavier <noam.favier@learner.42.tech>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/10/26 14:02:09 by noamfavier        #+#    #+#             */
-/*   Updated: 2026/10/26 14:44:31 by noamfavier       ###   ########.fr       */
+/*   Created: 2026/11/14 14:15:38 by nfavier           #+#    #+#             */
+/*   Updated: 2026/11/14 14:15:38 by nfavier          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
 #include "libft.h"
 
 int	ft_toupper(int c)

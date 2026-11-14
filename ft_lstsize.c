@@ -3,12 +3,13 @@
 /*                                                        :::      ::::::::   */
 /*   ft_lstsize.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: noamfavier <noam.favier@learner.42.tech>   +#+  +:+       +#+        */
+/*   By: nfavier <noam.favier@learner.42.tech>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/10/29 17:53:27 by noamfavier        #+#    #+#             */
-/*   Updated: 2026/11/03 21:28:11 by noamfavier       ###   ########.fr       */
+/*   Created: 2026/11/14 14:15:53 by nfavier           #+#    #+#             */
+/*   Updated: 2026/11/14 14:15:53 by nfavier          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
 #include "libft.h"
 
 unsigned int	ft_lstsize(t_list *begin_list)

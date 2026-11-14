@@ -3,12 +3,13 @@
 /*                                                        :::      ::::::::   */
 /*   ft_bzero.c                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: noamfavier <noam.favier@learner.42.tech>   +#+  +:+       +#+        */
+/*   By: nfavier <noam.favier@learner.42.tech>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/10/26 15:16:56 by noamfavier        #+#    #+#             */
-/*   Updated: 2026/10/26 15:18:49 by noamfavier       ###   ########.fr       */
+/*   Created: 2026/11/14 14:14:08 by nfavier           #+#    #+#             */
+/*   Updated: 2026/11/14 14:14:09 by nfavier          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
 #include "libft.h"
 
 void	ft_bzero(void *s, size_t n)
