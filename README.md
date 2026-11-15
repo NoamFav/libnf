@@ -1,4 +1,23 @@
-# libnf
+<div align="center">
+
+<h1>libnf</h1>
+
+<p><strong>My personal C standard library.</strong></p>
+
+<p>
+  <img alt="C" src="https://img.shields.io/badge/-C-A8B9CC?style=flat-square&logo=c&logoColor=black">
+  <a href="LICENSE"><img alt="license: Apache 2.0" src="https://img.shields.io/badge/license-Apache%202.0-D22128?style=flat-square&logo=apache&logoColor=white"></a>
+</p>
+
+<p>
+  <a href="#features">Features</a> ·
+  <a href="#getting-started">Getting started</a> ·
+  <a href="#usage">Usage</a> ·
+  <a href="#api-reference">API reference</a> ·
+  <a href="#project-layout">Project layout</a>
+</p>
+
+</div>
 
 A small C standard library of my own, built as a static archive (`libnf.a`).
 
@@ -6,18 +25,6 @@ libnf started out as **libft**, the first project of the 42 curriculum, where yo
 reimplement part of libc from scratch. I've since repurposed it as my personal
 toolkit: functions renamed from `ft_*` to `nf_*`, sources split into modules,
 and my own `printf` and `get_next_line` included in the same archive.
-
-![C](https://img.shields.io/badge/language-C-00599C?logo=c)
-![License](https://img.shields.io/badge/license-Apache--2.0-blue)
-
-## Table of contents
-
-- [Features](#features)
-- [Getting started](#getting-started)
-- [Usage](#usage)
-- [API reference](#api-reference)
-- [Project layout](#project-layout)
-- [License](#license)
 
 ## Features
 
