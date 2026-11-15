@@ -12,17 +12,16 @@
 
 #include "libft.h"
 
-char	*ft_strdup(const char *src)
-{
-	size_t	len;
-	char	*cp;
+char *ft_strdup(const char *src) {
+  size_t len;
+  char *cp;
 
-	if (!src)
-		return (NULL);
-	len = ft_strlen(src);
-	cp = malloc((len + 1) * sizeof(char));
-	if (!cp)
-		return (NULL);
-	ft_memcpy(cp, src, len + 1);
-	return (cp);
+  if (!src)
+    return (NULL);
+  len = ft_strlen(src);
+  cp = malloc((len + 1) * sizeof(char));
+  if (!cp)
+    return (NULL);
+  ft_memcpy(cp, src, len + 1);
+  return (cp);
 }

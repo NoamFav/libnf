@@ -12,17 +12,15 @@
 
 #include "libft.h"
 
-int	ft_memcmp(const void *a, const void *b, size_t n)
-{
-	const unsigned char	*p = a;
-	const unsigned char	*q = b;
+int ft_memcmp(const void *a, const void *b, size_t n) {
+  const unsigned char *p = a;
+  const unsigned char *q = b;
 
-	while (n--)
-	{
-		if (*p != *q)
-			return ((int)*p - (int)*q);
-		p++;
-		q++;
-	}
-	return (0);
+  while (n--) {
+    if (*p != *q)
+      return ((int)*p - (int)*q);
+    p++;
+    q++;
+  }
+  return (0);
 }
