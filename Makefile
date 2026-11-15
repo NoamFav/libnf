@@ -17,25 +17,25 @@ OBJ_DIR		:= obj
 #                                   sources                                    #
 # ---------------------------------------------------------------------------- #
 
-FD			:= ft_putchar_fd ft_putendl_fd ft_putnbr_fd ft_putstr_fd
+FD			:= nf_putchar_fd nf_putendl_fd nf_putnbr_fd nf_putstr_fd
 
 GNL			:= get_next_line get_next_line_utils
 
-LST			:= ft_lstadd_back ft_lstadd_front ft_lstclear ft_lstdelone \
-			   ft_lstiter ft_lstlast ft_lstmap ft_lstnew ft_lstsize
+LST			:= nf_lstadd_back nf_lstadd_front nf_lstclear nf_lstdelone \
+			   nf_lstiter nf_lstlast nf_lstmap nf_lstnew nf_lstsize
 
-MEMORY		:= ft_bzero ft_calloc ft_memchr ft_memcmp ft_memcpy \
-			   ft_memmove ft_memset
+MEMORY		:= nf_bzero nf_calloc nf_memchr nf_memcmp nf_memcpy \
+			   nf_memmove nf_memset
 
-OTHER		:= ft_atoi ft_itoa ft_tolower ft_toupper
+OTHER		:= nf_atoi nf_itoa nf_tolower nf_toupper
 
-PRINTF		:= ft_printf put_base
+PRINTF		:= nf_printf put_base
 
-STR			:= ft_split ft_strchr ft_strdup ft_striteri ft_strjoin \
-			   ft_strlcat ft_strlcpy ft_strlen ft_strmapi ft_strncmp \
-			   ft_strnstr ft_strrchr ft_strtrim ft_substr
+STR			:= nf_split nf_strchr nf_strdup nf_striteri nf_strjoin \
+			   nf_strlcat nf_strlcpy nf_strlen nf_strmapi nf_strncmp \
+			   nf_strnstr nf_strrchr nf_strtrim nf_substr
 
-TYPE		:= ft_isalnum ft_isalpha ft_isascii ft_isdigit ft_isprint
+TYPE		:= nf_isalnum nf_isalpha nf_isascii nf_isdigit nf_isprint
 
 SRCS		:= $(addprefix fd/,		$(FD)) \
 			   $(addprefix gnl/,	$(GNL)) \

@@ -4,7 +4,7 @@
 #include "libft.h"
 #include "printf.h"
 
-static int ft_decimal_to_base(char res[], unsigned long n, char *base) {
+static int nf_decimal_to_base(char res[], unsigned long n, char *base) {
   size_t i;
   size_t len;
   int tmp;
@@ -12,7 +12,7 @@ static int ft_decimal_to_base(char res[], unsigned long n, char *base) {
 
   i = 0;
   tmp = 42;
-  base_n = ft_strlen(base);
+  base_n = nf_strlen(base);
   while (n > 0) {
     res[i++] = base[n % base_n];
     n /= base_n;
@@ -47,7 +47,7 @@ int pf_put_int(int n) {
 int pf_put_str(char *str) {
   if (!str)
     return (write(1, "(null)", 6));
-  return (write(1, str, ft_strlen(str)));
+  return (write(1, str, nf_strlen(str)));
 }
 
 int pf_put_ptr(void *p) {
@@ -69,6 +69,6 @@ int pf_put_base(unsigned long n, char *base) {
 
   if (n == 0)
     return (write(1, "0", 1));
-  len = ft_decimal_to_base(buf, n, base);
+  len = nf_decimal_to_base(buf, n, base);
   return (write(1, buf, len));
 }

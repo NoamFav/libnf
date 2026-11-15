@@ -1,8 +1,8 @@
 /* SPDX-FileCopyrightText: 2026 Noam Favier */
 /* SPDX-License-Identifier: Apache-2.0 */
 
-#ifndef FT_PRINTF_H
-#define FT_PRINTF_H
+#ifndef NF_PRINTF_H
+#define NF_PRINTF_H
 
 #include <stdarg.h>
 #include <stddef.h>
@@ -12,7 +12,7 @@
 #define BASE_16 "0123456789abcdef"
 #define BASE_16_UP "0123456789ABCDEF"
 
-int ft_printf(const char *format, ...);
+int nf_printf(const char *format, ...);
 int pf_put_int(int n);
 int pf_put_str(char *s);
 int pf_put_base(unsigned long n, char *base);
