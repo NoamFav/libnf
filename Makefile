@@ -1,36 +1,111 @@
-NAME		= libft.a
-CC			= cc
-CFLAGS		= -Wall -Wextra -Werror
-AR			= ar rcs
+# **************************************************************************** #
+#                                    libft                                     #
+# **************************************************************************** #
 
-SRCS		= ft_isalpha.c ft_isdigit.c ft_isalnum.c ft_isascii.c ft_isprint.c \
-			  ft_strlen.c ft_memset.c ft_bzero.c ft_memcpy.c ft_memmove.c \
-			  ft_strlcpy.c ft_strlcat.c ft_toupper.c ft_tolower.c ft_strchr.c \
-			  ft_strrchr.c ft_strncmp.c ft_memchr.c ft_memcmp.c ft_strnstr.c \
-			  ft_atoi.c ft_calloc.c ft_strdup.c \
-			  ft_substr.c ft_strjoin.c ft_strtrim.c ft_split.c ft_itoa.c \
-			  ft_strmapi.c ft_striteri.c ft_putchar_fd.c ft_putstr_fd.c \
-			  ft_putendl_fd.c ft_putnbr_fd.c \
-			  ft_lstnew.c ft_lstadd_front.c ft_lstsize.c \
-			  ft_lstlast.c ft_lstadd_back.c ft_lstdelone.c \
-			  ft_lstclear.c ft_lstiter.c ft_lstmap.c
+NAME		:= libft.a
 
-OBJS		= $(SRCS:.c=.o)
+CC			:= cc
+CFLAGS		:= -Wall -Wextra -Werror
+CPPFLAGS	:= -Iincludes -MMD -MP
+AR			:= ar rcs
+RM			:= rm -rf
+
+SRC_DIR		:= src
+OBJ_DIR		:= obj
+
+# ---------------------------------------------------------------------------- #
+#                                   sources                                    #
+# ---------------------------------------------------------------------------- #
+
+FD			:= ft_putchar_fd ft_putendl_fd ft_putnbr_fd ft_putstr_fd
+
+GNL			:= get_next_line get_next_line_utils
+
+LST			:= ft_lstadd_back ft_lstadd_front ft_lstclear ft_lstdelone \
+			   ft_lstiter ft_lstlast ft_lstmap ft_lstnew ft_lstsize
+
+MEMORY		:= ft_bzero ft_calloc ft_memchr ft_memcmp ft_memcpy \
+			   ft_memmove ft_memset
+
+OTHER		:= ft_atoi ft_itoa ft_tolower ft_toupper
+
+PRINTF		:= ft_printf put_base
+
+STR			:= ft_split ft_strchr ft_strdup ft_striteri ft_strjoin \
+			   ft_strlcat ft_strlcpy ft_strlen ft_strmapi ft_strncmp \
+			   ft_strnstr ft_strrchr ft_strtrim ft_substr
+
+TYPE		:= ft_isalnum ft_isalpha ft_isascii ft_isdigit ft_isprint
+
+SRCS		:= $(addprefix fd/,		$(FD)) \
+			   $(addprefix gnl/,	$(GNL)) \
+			   $(addprefix lst/,	$(LST)) \
+			   $(addprefix memory/,	$(MEMORY)) \
+			   $(addprefix other/,	$(OTHER)) \
+			   $(addprefix printf/,	$(PRINTF)) \
+			   $(addprefix str/,	$(STR)) \
+			   $(addprefix type/,	$(TYPE))
+
+OBJS		:= $(addprefix $(OBJ_DIR)/, $(addsuffix .o, $(SRCS)))
+DEPS		:= $(OBJS:.o=.d)
+
+# ---------------------------------------------------------------------------- #
+#                         go fast: use every core                              #
+# ---------------------------------------------------------------------------- #
+
+NPROC		:= $(shell nproc 2>/dev/null || sysctl -n hw.ncpu 2>/dev/null || echo 4)
+MAKEFLAGS	+= -j$(NPROC) --no-print-directory
+
+# ---------------------------------------------------------------------------- #
+#                         colors (make V=1 for raw output)                     #
+# ---------------------------------------------------------------------------- #
+
+RESET		:= \033[0m
+BOLD		:= \033[1m
+DIM			:= \033[2m
+RED			:= \033[31m
+GREEN		:= \033[32m
+YELLOW		:= \033[33m
+BLUE		:= \033[34m
+MAGENTA		:= \033[35m
+CYAN		:= \033[36m
+
+ifeq ($(V),1)
+  Q			:=
+  LOG		:= @true
+else
+  Q			:= @
+  LOG		:= @printf
+endif
+
+# ---------------------------------------------------------------------------- #
+#                                    rules                                     #
+# ---------------------------------------------------------------------------- #
 
 all: $(NAME)
 
 $(NAME): $(OBJS)
-	$(AR) $(NAME) $(OBJS)
+	$(Q)$(AR) $@ $^
+	$(LOG) "$(BOLD)$(GREEN)✓ linked$(RESET)   $(BOLD)$@$(RESET) $(DIM)($(words $^) objects)$(RESET)\n"
 
-%.o: %.c libft.h
-	$(CC) $(CFLAGS) -c $< -o $@
+$(OBJ_DIR)/%.o: $(SRC_DIR)/%.c
+	@mkdir -p $(@D)
+	$(LOG) "$(CYAN)  CC$(RESET)  $(DIM)$(dir $*)$(RESET)$(notdir $*)\n"
+	$(Q)$(CC) $(CFLAGS) $(CPPFLAGS) -c $< -o $@
 
 clean:
-	rm -f $(OBJS)
+	$(LOG) "$(YELLOW)✗ removed$(RESET)  $(OBJ_DIR)/\n"
+	$(Q)$(RM) $(OBJ_DIR)
 
 fclean: clean
-	rm -f $(NAME)
+	$(LOG) "$(RED)✗ removed$(RESET)  $(NAME)\n"
+	$(Q)$(RM) $(NAME)
 
-re: fclean all
+# sequential on purpose: `re: fclean all` races under -j
+re:
+	@$(MAKE) fclean
+	@$(MAKE) all
+
+-include $(DEPS)
 
 .PHONY: all clean fclean re
