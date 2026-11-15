@@ -1,3 +1,6 @@
+/* SPDX-FileCopyrightText: 2026 Noam Favier */
+/* SPDX-License-Identifier: Apache-2.0 */
+
 #include "libft.h"
 
 size_t ft_strlen(const char *str) {

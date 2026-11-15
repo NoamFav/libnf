@@ -1,3 +1,6 @@
+/* SPDX-FileCopyrightText: 2026 Noam Favier */
+/* SPDX-License-Identifier: Apache-2.0 */
+
 #ifndef FT_PRINTF_H
 #define FT_PRINTF_H
 

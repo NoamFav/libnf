@@ -1,3 +1,6 @@
+/* SPDX-FileCopyrightText: 2026 Noam Favier */
+/* SPDX-License-Identifier: Apache-2.0 */
+
 #include "get_next_line.h"
 
 char *free_all(t_stash *stash) {

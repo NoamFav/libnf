@@ -1,3 +1,6 @@
+/* SPDX-FileCopyrightText: 2026 Noam Favier */
+/* SPDX-License-Identifier: Apache-2.0 */
+
 #include "libft.h"
 
 void *ft_memcpy(void *dst, const void *src, size_t n) {

@@ -1,3 +1,6 @@
+/* SPDX-FileCopyrightText: 2026 Noam Favier */
+/* SPDX-License-Identifier: Apache-2.0 */
+
 #include "printf.h"
 
 int dispatch(char c, va_list *ap) {

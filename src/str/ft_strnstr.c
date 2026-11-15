@@ -1,3 +1,6 @@
+/* SPDX-FileCopyrightText: 2026 Noam Favier */
+/* SPDX-License-Identifier: Apache-2.0 */
+
 #include "libft.h"
 
 char *ft_strnstr(const char *big, const char *little, size_t len) {

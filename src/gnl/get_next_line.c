@@ -1,3 +1,6 @@
+/* SPDX-FileCopyrightText: 2026 Noam Favier */
+/* SPDX-License-Identifier: Apache-2.0 */
+
 #include "get_next_line.h"
 
 ssize_t stash_read(int fd, t_stash *stash) {

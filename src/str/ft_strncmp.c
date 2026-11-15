@@ -1,3 +1,6 @@
+/* SPDX-FileCopyrightText: 2026 Noam Favier */
+/* SPDX-License-Identifier: Apache-2.0 */
+
 #include "libft.h"
 
 int ft_strncmp(const char *s1, const char *s2, size_t n) {
