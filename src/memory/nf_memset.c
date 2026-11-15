@@ -1,7 +1,7 @@
 /* SPDX-FileCopyrightText: 2026 Noam Favier */
 /* SPDX-License-Identifier: Apache-2.0 */
 
-#include "libft.h"
+#include "libnf.h"
 
 void *nf_memset(void *s, int c, size_t n) {
   size_t i;

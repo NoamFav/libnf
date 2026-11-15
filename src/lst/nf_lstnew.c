@@ -1,7 +1,7 @@
 /* SPDX-FileCopyrightText: 2026 Noam Favier */
 /* SPDX-License-Identifier: Apache-2.0 */
 
-#include "libft.h"
+#include "libnf.h"
 
 t_list *nf_lstnew(void *content) {
   t_list *head;

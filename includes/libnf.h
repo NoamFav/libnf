@@ -1,8 +1,8 @@
 /* SPDX-FileCopyrightText: 2026 Noam Favier */
 /* SPDX-License-Identifier: Apache-2.0 */
 
-#ifndef LIBFT_H
-#define LIBFT_H
+#ifndef LIBNF_H
+#define LIBNF_H
 
 #include <stdlib.h>
 #include <unistd.h>

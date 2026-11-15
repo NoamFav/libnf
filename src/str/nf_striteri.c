@@ -1,7 +1,7 @@
 /* SPDX-FileCopyrightText: 2026 Noam Favier */
 /* SPDX-License-Identifier: Apache-2.0 */
 
-#include "libft.h"
+#include "libnf.h"
 
 void nf_striteri(char *s, void (*f)(unsigned int, char *)) {
   unsigned int i;

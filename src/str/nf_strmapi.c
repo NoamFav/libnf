@@ -1,7 +1,7 @@
 /* SPDX-FileCopyrightText: 2026 Noam Favier */
 /* SPDX-License-Identifier: Apache-2.0 */
 
-#include "libft.h"
+#include "libnf.h"
 
 char *nf_strmapi(char const *s, char (*f)(unsigned int, char)) {
   size_t len;

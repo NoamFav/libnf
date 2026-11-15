@@ -1,7 +1,7 @@
 /* SPDX-FileCopyrightText: 2026 Noam Favier */
 /* SPDX-License-Identifier: Apache-2.0 */
 
-#include "libft.h"
+#include "libnf.h"
 
 int nf_strncmp(const char *s1, const char *s2, size_t n) {
   while (n && *s1 && (*s1 == *s2)) {

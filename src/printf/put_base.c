@@ -1,7 +1,7 @@
 /* SPDX-FileCopyrightText: 2026 Noam Favier */
 /* SPDX-License-Identifier: Apache-2.0 */
 
-#include "libft.h"
+#include "libnf.h"
 #include "printf.h"
 
 static int nf_decimal_to_base(char res[], unsigned long n, char *base) {

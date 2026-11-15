@@ -1,7 +1,7 @@
 /* SPDX-FileCopyrightText: 2026 Noam Favier */
 /* SPDX-License-Identifier: Apache-2.0 */
 
-#include "libft.h"
+#include "libnf.h"
 
 t_list *nf_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *)) {
   t_list *new_list;
