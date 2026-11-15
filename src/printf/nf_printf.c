@@ -20,7 +20,7 @@ static int dispatch(char c, va_list *ap) {
     return (pf_put_ptr(va_arg(*ap, void *)));
   if (c == '%')
     return (write(1, "%", 1));
-  return (0);
+  return (write(1, (char[]){'%', c}, 2));
 }
 
 int nf_printf(const char *format, ...) {

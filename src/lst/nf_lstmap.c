@@ -13,7 +13,8 @@ t_list *nf_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *)) {
     content = (*f)(lst->content);
     node = nf_lstnew(content);
     if (!node) {
-      del(content);
+      if (del)
+        del(content);
       nf_lstclear(&new_list, del);
       return (NULL);
     }
