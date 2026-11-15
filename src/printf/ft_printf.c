@@ -3,21 +3,21 @@
 
 #include "printf.h"
 
-int dispatch(char c, va_list *ap) {
+static int dispatch(char c, va_list *ap) {
   if (c == 'c')
     return (write(1, &(char){va_arg(*ap, int)}, 1));
   if (c == 'd' || c == 'i')
-    return (put_int(va_arg(*ap, int)));
+    return (pf_put_int(va_arg(*ap, int)));
   if (c == 'x')
-    return (put_base(va_arg(*ap, unsigned int), BASE_16));
+    return (pf_put_base(va_arg(*ap, unsigned int), BASE_16));
   if (c == 'X')
-    return (put_base(va_arg(*ap, unsigned int), BASE_16_UP));
+    return (pf_put_base(va_arg(*ap, unsigned int), BASE_16_UP));
   if (c == 'u')
-    return (put_base(va_arg(*ap, unsigned int), BASE_10));
+    return (pf_put_base(va_arg(*ap, unsigned int), BASE_10));
   if (c == 's')
-    return (put_str(va_arg(*ap, char *)));
+    return (pf_put_str(va_arg(*ap, char *)));
   if (c == 'p')
-    return (put_ptr(va_arg(*ap, void *)));
+    return (pf_put_ptr(va_arg(*ap, void *)));
   if (c == '%')
     return (write(1, "%", 1));
   return (0);
@@ -31,9 +31,9 @@ int ft_printf(const char *format, ...) {
 
   i = 0;
   count = 0;
-  va_start(ap, format);
   if (!format)
     return 0;
+  va_start(ap, format);
   while (format[i]) {
     if (format[i] == '%' && format[i + 1])
       ret = dispatch(format[++i], &ap);

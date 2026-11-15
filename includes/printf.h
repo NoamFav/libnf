@@ -13,10 +13,9 @@
 #define BASE_16_UP "0123456789ABCDEF"
 
 int ft_printf(const char *format, ...);
-int dispatch(char c, va_list *ap);
-int put_int(int n);
-int put_str(char *s);
-int put_base(unsigned long n, char *base);
-int put_ptr(void *p);
+int pf_put_int(int n);
+int pf_put_str(char *s);
+int pf_put_base(unsigned long n, char *base);
+int pf_put_ptr(void *p);
 
 #endif

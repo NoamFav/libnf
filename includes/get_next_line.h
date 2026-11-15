@@ -20,14 +20,10 @@ typedef struct s_stash {
   ssize_t n;
 } t_stash;
 
-ssize_t stash_read(int fd, t_stash *stash);
-char *stash_flush(t_stash *stash, ssize_t n);
 char *get_next_line(int fd);
 
-char *free_all(t_stash *stash);
-int expand_buff(t_stash *stash);
-char *pop_line(t_stash *stash);
-char *gnl_strdup(t_stash stash);
-ssize_t isin(const char *str, size_t len);
+char *gnl_free_all(t_stash *stash);
+int gnl_expand_buff(t_stash *stash);
+char *gnl_pop_line(t_stash *stash);
 
 #endif
